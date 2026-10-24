@@ -19,8 +19,7 @@ Driven by curiosity and continuous learning, I enjoy building systems that combi
 - PyTorch
 
 **Backend**
-- Flask
-- Django
+- fastapi
 
 ---
 
