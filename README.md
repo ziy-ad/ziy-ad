@@ -2,39 +2,59 @@
 
 <a href="https://github.com/oakoudad/badge42"><img src="https://badge.mediaplus.ma/greenbinary/zboualam" alt="zboualam's 42 stats" /></a>
 
-I'm a **1337 student** with a strong interest in **Artificial Intelligence, Machine Learning, and Backend Development**.  
-Driven by curiosity and continuous learning, I enjoy building systems that combine **low-level efficiency**, **data-driven intelligence**, and **scalable backend design**.
+I'm a 1337 student passionate about Backend Engineering, AI Integration, and DevOps.
+
+I'm interested in designing and building scalable, intelligent, and reliable systems by combining backend architectures, AI-powered applications, and modern infrastructure practices.
+
+Driven by curiosity and continuous learning, I enjoy exploring how software engineering, automation, and intelligent technologies can work together to build efficient and production-ready systems.
 
 ---
 
 ## 💻 Tech Stack & Skills
 
 **Languages**
-- C (solid low-level programming foundation)
-- Python (AI/ML & data analytics focus)
+- C
+- Python
+- go
 
-**AI / Data**
-- NumPy
-- Pandas
-- PyTorch
+**Devops**
+- git
+- CI/CD
+- docker 
+- Monitoring & Logging
+- Networking & Security
+- Programming & Scripting
 
-**Backend**
+**Backend Development**
 - fastapi
+- Backend Architecture
+- API Integration 
+
+**AI & Intelligent Systems**
+- Large Language Models (LLMs)
+- AI Integration
+- Function Calling & Structured Outputs
+- Data Processing
+- RAG systems
+---
+
+## What I'm Working On
+
+- Developing an LLM-powered system that translates natural language prompts into structured function calls with typed arguments.
+- Exploring the integration of AI capabilities into backend services and applications.
+- Learning containerization, CI/CD, and infrastructure automation to improve application deployment and reliability.
+- Exploring scalable backend architectures and efficient system design.
 
 ---
 
-## 🚀 What I'm Working On
+## Goals
 
-- Developing a system that translates **natural language prompts into structured function calls with typed arguments** (LLM-based).
-- Exploring how to **merge AI/ML and data analytics with backend systems** to build intelligent and scalable applications.
+My main goal is to become an engineer capable of designing and building scalable, intelligent, and production-ready systems by bringing together:
 
----
-
-## 🎯 Goals
-
-- Master **AI & Machine Learning**
-- Design and build **robust backend systems**
-- Bridge the gap between **intelligent models and production-ready backend architectures**
+- Backend Engineering: Designing robust APIs, services, and efficient architectures.
+- AI Engineering: Integrating intelligent models and AI-powered capabilities into real-world applications.
+- DevOps & Infrastructure: Automating infrastructure, improving deployment workflows, and building reliable and scalable environments.
+- Ultimately, I want to bridge the gap between backend systems, artificial intelligence, and infrastructure to build better, smarter, and more efficient software systems.
 
 ---
 
@@ -44,4 +64,5 @@ Driven by curiosity and continuous learning, I enjoy building systems that combi
 
 ---
 
-⭐ Always learning, always building.
+Just a curious person on a continuous journey to learn, explore, and discover more.
+ 
